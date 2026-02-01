@@ -1,0 +1,6 @@
+이 문서의 데이터 구조를 기준으로 supabase용 바로 실행 가능한 SQL 쿼리를 생성해 주세요
+필수요소
+- public.users : auth.users(id) 로 연결되는 사용자 프로필 테이블
+- public.todos : 각 사용자(user_id)별 할일 관리 테이블
+- 두 테이블 모두 RLS 활성화 및 정책(소유자만 읽기 / 쓰기)추가
+- 결과는 schema_sql 에 파일로 저장
